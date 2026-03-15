@@ -1,0 +1,2 @@
+// public/manifest.json — paste this as JSON not JS
+// Save as: public/manifest.json
